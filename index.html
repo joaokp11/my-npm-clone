@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>npm | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/npm.svg">
+    <meta name="theme-color" content="#cb3837">
+    <meta name="description" content="The world's largest software registry for publishing and discovering packages.">
+</head>
+
+<body>
+    <header class="navbar">
+        <nav class="nav-links">
+            <div class="upper">
+                <button id="toggle-btn"><i class='bx bx-moon'></i></button>
+                <ul>
+                    <li><a href="pro.html">Pro</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="#">Documentation</a></li>
+                </ul>
+            </div>
+            
+            <div class="header-container">
+                <div class="logo"><a href="index.html"><img src="./assets/icons/npm.svg" alt=""></a></div>
+                <div class="search-wrapper">
+                    <div class="search-box">
+                        <i class='bx bx-search'></i>
+                        <input type="text" placeholder="Search packages" />
+                    </div>
+                    <button class="search-btn">Search</button>
+                </div>
+                <div class="auth">
+                    <a href="#" class="signup">Sign Up</a>
+                    <a href="#" class="signin">Sign In</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="info">
+                <h1 class="heading">Build amazing things</h1>
+                <p>We're GitHub, the company behind the npm Registry and npm CLI. We offer those to the community for
+                free, but our day job is building and selling useful tools for developers like you.</p>
+
+                <h2 class="end">Take your JavaScript development up a notch</h2>
+                <p>Get started today for free, or step up to npm Pro to enjoy a premium JavaScript development experience, with features like private packages.</p>
+                <div class="m-info">
+                    <a href="#" class="get-started">Sign up for free</a>
+                    <a href="#" class="pro">Learn about Pro</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="company">
+            <div class="company-info">
+                <img src="./ck3uwed1cmso79y74pjugy10f-gak-2x.png" alt="">
+                <h2>Bring the best of open source to you, your team, and your company</h2>
+                <p>Relied upon by more than 17 million developers worldwide, npm is committed to making JavaScript development elegant, productive, and safe. The free npm Registry has become the center of JavaScript code sharing, and with more than two million packages, the largest software registry in the world. Our other tools and services take the Registry, and the work you do around it, to the next level.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logos">
+                    <div class="npm">
+                        <a href=""><img src="./assets/icons/npm-svgrepo-com.svg" alt=""></a>
+                    </div>
+                    <div class="github">
+                        <a href=""><img src="./assets/icons/github.svg" alt=""></a>
+                    </div>
+            </div>
+            <div class="footer-links">
+                <div class="support">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="">Help</a></li>
+                        <li><a href="">Advisories</a></li>
+                        <li><a href="">Status</a></li>
+                        <li><a href="">Contact npm</a></li>
+                    </ul>
+                </div>
+                <div class="media">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Blog</a></li>
+                        <li><a href="">Press</a></li>
+                    </ul>
+                </div>
+                <div class="legal">
+                    <h3>Terms & Policies </h3>
+                    <ul>
+                        <li><a href="">Policies</a></li>
+                        <li><a href="">Terms of Use</a></li>
+                        <li><a href="">Code of Conduct</a></li>
+                        <li><a href="">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js')
+                .then(registration => {
+                    console.log('Service Worker registered successfully:', registration);
+                })
+                .catch(error => {
+                    console.log('Service Worker registration failed:', error);
+                });
+        }
+    </script>
+</body>
+
+
+
+
+</html>
